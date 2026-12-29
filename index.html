@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101827"><meta name="description" content="CCNA 200-301 question practice">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml">
+  <title>CCNA 200-301 — Question Practice</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div class="brand"><div class="mark">CC</div><div><strong>CCNA 200-301</strong><small>Question practice · Dump order</small></div></div><button id="resetBtn" class="ghost small">Xóa tiến độ</button></header>
+<main>
+  <section class="hero"><div><p class="eyebrow">EXAM PREPARATION</p><h1>Luyện câu hỏi<br><span>theo thứ tự Dump</span></h1><p class="sub">Chọn đáp án trước. Chỉ khi bấm kiểm tra, đáp án và giải thích mới xuất hiện.</p></div><div class="progress-card"><div class="progress-head"><span>Tiến độ</span><b id="progressText">0 / 1.242</b></div><div class="bar"><i id="progressBar"></i></div><div class="stats"><div><b id="doneCount">0</b><small>Đã làm</small></div><div><b id="correctCount">0</b><small>Đúng</small></div><div><b id="accuracy">—</b><small>Chính xác</small></div></div></div></section>
+  <section class="toolbar"><div class="jump"><label for="jumpInput">Đến câu</label><input id="jumpInput" type="number" min="1" max="1242" placeholder="1"><button id="jumpBtn">Đi</button></div><div class="filters"><button class="filter active" data-filter="all">Tất cả</button><button class="filter" data-filter="unseen">Chưa làm</button><button class="filter" data-filter="wrong">Làm sai</button></div><input id="searchInput" class="search" type="search" placeholder="Tìm theo số câu hoặc từ khóa…"></section>
+  <section class="quiz-card" aria-live="polite">
+    <div class="question-meta"><span id="questionNumber">QUESTION 1 / 1242</span><span id="questionType" class="pill">Single / multiple choice</span></div>
+    <div id="questionStem" class="stem"></div>
+    <div id="notice" class="notice hidden"></div>
+    <div id="options" class="options"></div>
+    <div id="result" class="result hidden"></div>
+    <div class="actions"><button id="checkBtn" class="primary">Kiểm tra đáp án</button><button id="solutionBtn" class="secondary hidden">Hiện lời giải</button><button id="nextBtn" class="next">Câu tiếp theo →</button></div>
+    <div class="navrow"><button id="prevBtn" class="ghost">← Câu trước</button><span id="savedLabel">Tiến độ tự lưu trên thiết bị</span><button id="nextBottomBtn" class="ghost">Câu sau →</button></div>
+  </section>
+  <section class="footnote"><b>Lưu ý dữ liệu:</b> Nội dung câu hỏi, lựa chọn và lời giải được trích từ PDF. Các câu cần hình/exhibit hoặc dạng kéo-thả có thể không hiển thị đầy đủ hình ảnh trong phiên bản này. Một số đáp án đã được hiệu chỉnh khi phát hiện key trong PDF sai; những câu đó có ghi chú riêng.</section>
+</main>
+<footer>CCNA 200-301 · Personal study tool <span>Works offline after first load</span></footer>
+<script src="app.js"></script>
+</body></html>
