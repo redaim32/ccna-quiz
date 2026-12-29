@@ -22,3 +22,10 @@ Static, mobile-friendly quiz website generated from the user-provided `Dump200-3
 4. Open the published `https://<username>.github.io/<repository>/` URL.
 
 Note: GitHub Pages is public. Anyone with the URL can view and download the question bank in `questions.json`.
+
+
+## Bản dựng đầy đủ có PDF gốc đã hiệu chỉnh
+
+Website chứa `questions.json` (1.242 câu theo thứ tự) và file `CCNA_200-301_Dump_with_Verified_Corrections.pdf` (998 trang: 996 trang dump gốc + 2 trang phụ lục hiệu chỉnh). PDF được giữ nguyên để người học xem tất cả hình minh họa, topology, Exhibit, bảng biểu và dạng câu hỏi tương tác đặc biệt không thể tái tạo bằng giao diện trắc nghiệm. Trên website chọn **Mở PDF đầy đủ** hoặc mở phần xem PDF nhúng.
+
+Khi cập nhật GitHub Pages, tải lên cả file PDF cùng các file website ở thư mục gốc.

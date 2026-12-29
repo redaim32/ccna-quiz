@@ -1,4 +1,4 @@
-const CACHE = 'ccna-dump-practice-v1';
+const CACHE = 'ccna-dump-practice-v2';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'questions.json', 'manifest.webmanifest', 'icon.svg'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)));
